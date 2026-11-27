@@ -1,4 +1,3 @@
-
 # 🍰 Sweet Bakery Website
 
 A beautiful bakery website built with **React.js and Vite**, featuring an attractive bakery-themed design and a delightful browsing experience.
@@ -9,7 +8,7 @@ A beautiful bakery website built with **React.js and Vite**, featuring an attrac
 
 ## 📸 Website Preview
 
-![Sweet Bakery Website](./Sweet_Bakery_Website/Picture.png)
+![Sweet Bakery Website](./Picture.png)
 
 ## 🛠️ Technologies Used
 
@@ -64,7 +63,7 @@ This project is deployed on **Vercel**.
 🔗 Live Website:
 https://sweet-bakery-website-two.vercel.app/
 
-## 👨‍💻 Developer
+## 👨‍💻 ABIHA NADEEM
 
 Created with ❤️ using React and Vite.
 
